@@ -41,12 +41,12 @@ const ProfilePage = () => {
           <img src={selectedImg ? URL.createObjectURL(selectedImg): avatar_icon} alt='' className={`w-12 h-12 ${selectedImg && 'rounded-full'}`}/>
          upload profile image
         </label>
-        <input onChange={(e)=>setBio(e.target.value)} value={bio} 
+        <input onChange={(e)=>setName(e.target.value)} value={name} 
          type='text' required placeholder='Your name ' className='p-2 border
         border-gray-500 rounded-md focus:outline-none focus:ring-2
         focus:ring-violet-500'/>
         <textarea 
-        onChange={(e)=>setName(e.target.value)} value={name}placeholder='Write profile bio' required
+        onChange={(e)=>setBio(e.target.value)} value={bio}placeholder='Write profile bio' required
         className='p-2 border border-gray-500 rounded-md focus:outline-none focus:ring-2
         focus-violet-500' rows={4}></textarea>
         <button type='submit' className='bg-gradient-to-r from-purple-400 to-violet-600
